@@ -1,0 +1,14 @@
+[Unit]
+Description=Portfolio Intel Web Dashboard
+After=network.target
+
+[Service]
+Type=simple
+User=YOUR_USER
+WorkingDirectory=/path/to/portfolio-intel
+ExecStart=/path/to/portfolio-intel/venv/bin/python src/web/app.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

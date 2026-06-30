@@ -1,0 +1,10 @@
+[Unit]
+Description=Portfolio Intel Pre-Market Timer
+Requires=portfolio-intel-premarket.service
+
+[Timer]
+OnCalendar=Mon-Fri 06:30 America/New_York
+Persistent=true
+
+[Install]
+WantedBy=timers.target

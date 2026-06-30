@@ -1,0 +1,10 @@
+[Unit]
+Description=Portfolio Intel Midday Timer
+Requires=portfolio-intel-intraday.service
+
+[Timer]
+OnCalendar=Mon-Fri 12:00 America/New_York
+Persistent=true
+
+[Install]
+WantedBy=timers.target

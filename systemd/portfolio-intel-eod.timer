@@ -1,0 +1,10 @@
+[Unit]
+Description=Portfolio Intel EOD Timer
+Requires=portfolio-intel-eod.service
+
+[Timer]
+OnCalendar=Mon-Fri 15:45 America/New_York
+Persistent=true
+
+[Install]
+WantedBy=timers.target

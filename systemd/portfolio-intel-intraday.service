@@ -1,0 +1,9 @@
+[Unit]
+Description=Portfolio Intel Midday Brief
+After=network.target
+
+[Service]
+Type=oneshot
+User=YOUR_USER
+WorkingDirectory=/path/to/portfolio-intel
+ExecStart=/path/to/portfolio-intel/venv/bin/python src/orchestrator.py --run-type intraday
